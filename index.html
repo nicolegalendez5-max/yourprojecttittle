@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+        /* Modern Dark Aesthetic */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #0f172a; /* Deep Dark Blue */
+            background-image: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px); /* Glass effect */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .profile-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8; /* Cyan Border */
+            padding: 5px;
+        }
+
+        .badge {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            background: #38bdf8;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 3px solid #0f172a;
+        }
+
+        h1 { font-size: 1.8rem; margin-bottom: 8px; letter-spacing: -0.5px; }
+        p.subtitle { color: #94a3b8; margin-bottom: 25px; font-size: 0.95rem; }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .skill-tag {
+            background: rgba(56, 189, 248, 0.1);
+            color: #38bdf8;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .btn-deploy {
+            background: #f8fafc;
+            color: #0f172a;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 12px;
+            font-weight: 700;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .btn-deploy:hover {
+            background: #38bdf8;
+            color: white;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-card">
+        <div class="profile-wrapper">
+            <img src="https://scontent.fcgy1-3.fna.fbcdn.net/v/t39.30808-6/597493797_868714492778268_4773603843710139356_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=53a332&_nc_eui2=AeGaPg0cTubmheKeQDPsfOwW1Lr0yW1gJxzUuvTJbWAnHO8SpxmAXYVFj_NBV7DsNudh8erTttanAlisLdq4lVrI&_nc_ohc=hcg1eYeW-FoQ7kNvwHa47b0&_nc_oc=AdlonjXKhpRmhmkzJPYOlnyNTa3Uc8jC63ZTFmxfQtJ55kOnddxmJ0SIXo4MB0IZ9gqbyUG3y_R5L9rnoLD5L3Nz&_nc_zt=23&_nc_ht=scontent.fcgy1-3.fna&_nc_gid=WaaBuJtct3GaHKwE9Bl4Hw&_nc_ss=8&oh=00_AfzBSzqLM_ufCToJC1TkF9aAoREdag0WbMORPS59osYzmw&oe=69B34D5F" alt="Tech Setup" class="profile-img">
+            <div class="badge"></div>
+        </div>
+        
+        <h1>CREATED BY NICOLE 🚀</h1>
+        <p class="subtitle">Focusing on Clean Code </p>
+
+        <div class="skills-container">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">GitHub</span>
+        </div>
+
+        <a href="https://github.com" class="btn-deploy" target="_blank">View My GitHub</a>
+    </div>
+
+</body>
+</html>
